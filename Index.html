@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIK RESIN ART</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="video-overlay">
+        <video id="welcome-video-desktop" class="welcome-video" muted playsinline>
+            <source src="desktop-video.mp4" type="video/mp4">
+        </video>
+        <video id="welcome-video-mobile" class="welcome-video" muted playsinline>
+            <source src="mobile-video.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <header>
+            <h1>LIK RESIN ART</h1>
+            <p>Beautiful Handmade Resin Creations</p>
+        </header>
+
+        <section class="order-section">
+            <h2>Place Your Order</h2>
+            <form id="order-form">
+                <label for="whatsapp">Your WhatsApp Number:</label>
+                <input type="tel" id="whatsapp" placeholder="+91 XXXXX XXXXX" required>
+
+                <label for="product">Select Resin Art:</label>
+                <select id="product" required>
+                    <option value="Resin Coasters">Resin Coasters</option>
+                    <option value="Custom Ocean Frame">Custom Ocean Frame</option>
+                    <option value="Resin Jewelry">Resin Jewelry</option>
+                </select>
+
+                <button type="submit">Submit Order via WhatsApp</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
